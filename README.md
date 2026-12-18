@@ -52,8 +52,8 @@ The Einstein tensor vanishes. The conformal factor obeys an elliptic equation in
 ## Numerical companions
 
 Two repositories illustrate the paper with simulations:
-- [geometric_radiation_2d](../geometric_radiation_2d): dimension two with a Lorentzian background. The conformal factor obeys a wave equation, and singularities travel along null geodesics.
-- [gravitational_waves](../gravitational_waves): dimension four, in Minkowski and Schwarzschild. The two gravitational-wave polarizations travel along null rays, and the Regge–Wheeler ringdown is computed.
+- [geometric_radiation_2d](https://github.com/kingfede/geometric_radiation_2d): dimension two with a Lorentzian background. The conformal factor obeys a wave equation, and singularities travel along null geodesics.
+- [gravitational_waves](https://github.com/kingfede/gravitational_waves): dimension four, in Minkowski and Schwarzschild. The two gravitational-wave polarizations travel along null rays, and the Regge–Wheeler ringdown is computed.
 
 ## How to cite
 
