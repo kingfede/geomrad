@@ -4,7 +4,7 @@
 
 Federico Ferri — preprint, October 2026
 
-📄 **[Read the paper (PDF)](geometric_radiation.pdf)**
+📄 **[Read the paper (PDF)](geomrad_nuovo.pdf)**
 
 ---
 
